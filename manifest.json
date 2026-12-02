@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Calculadora de Pizza Napolitana con Biga",
+  "short_name": "Pizza con Biga",
+  "description": "Calcula tu masa napolitana con biga y prepara la receta paso a paso, incluso sin conexión.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#a63d28",
+  "categories": ["food", "utilities"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
